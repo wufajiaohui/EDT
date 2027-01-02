@@ -1,4 +1,4 @@
-saas.sin.fan:443#▼ 優選IPv4 | 01-02 00:18 | Cloudflare EDT
-43.168.16.67:443#CF | 43.168.16.67:443
+saas.sin.fan:443#▼ 優選IPv4 | 01-02 12:41 | Cloudflare EDT
+43.161.253.137:443#CF | 43.161.253.137:443
 194.36.24.9:443#CF | 194.36.24.9:443
 bestcf.030101.xyz:443#▲ 優選IPv4 | Cloudflare EDT | 感謝Xinyitang3
